@@ -18,5 +18,12 @@
         <file>images/image2.png</file>
         <file>images/stars.jpg</file>
         <file>qml/PageNumText.qml</file>
+        <file>shaders/curleffect1.frag</file>
+        <file>shaders/curleffect1.frag.qsb</file>
+        <file>shaders/curleffect1.vert.qsb</file>
+        <file>shaders/curleffect2.frag</file>
+        <file>shaders/curleffect2.frag.qsb</file>
+        <file>shaders/pageshader.frag</file>
+        <file>shaders/pageshader.frag.qsb</file>
     </qresource>
 </RCC>

@@ -1,4 +1,4 @@
-import QtQuick 2.3
+import QtQuick
 
 Item {
     id: viewer
@@ -361,7 +361,7 @@ Item {
             property bool curlRequest: false
             property bool isCanceled: false
 
-            onPositionChanged: {
+            onPositionChanged: function (mouse){
                 if (curlRequest) {
                     deltaX = curX - mouse.x;
                     if (deltaX && curlEffect.isReady)  {
@@ -397,7 +397,7 @@ Item {
                 }
             }
 
-            onPressed: {
+            onPressed: function(mouse) {
                 curlAnimation.cancel();
                 if (curlEffect.isReady) {
                     curX = mouse.x;
@@ -408,7 +408,7 @@ Item {
                 }
             }
 
-            onReleased: {
+            onReleased: function(mouse) {
                 curlRequest = false;
                 if (!curlEffect.isMoved)
                     return;
@@ -425,7 +425,7 @@ Item {
                 }
             }
 
-            onDoubleClicked: {
+            onDoubleClicked: function(mouse) {
                 if (curlEffect.isReady) {
                     deltaX = mouse.x < width / 2 ? -1 : 1;
                     posX = deltaX > 0 ? 1 : 0;
