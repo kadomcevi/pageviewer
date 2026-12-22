@@ -9,9 +9,9 @@ Item {
 //  Empty Page: ["", undefined, undefined, undefined]
         ["qrc:/images/image1.jpg", Image.PreserveAspectFit, undefined, undefined],
         ["", undefined, undefined, undefined],
-        ["", undefined, testText, "Title"],
-        ["qrc:/images/image2.png", Image.PreserveAspectFit, undefined, undefined],
-        ["", undefined, testText, "Title"],
+        ["", undefined, testText, "Page1"],
+        ["qrc:/images/image2.jpg", Image.PreserveAspectFit, undefined, undefined],
+        ["", undefined, testText, "Page2"],
         ["qrc:/images/stars.jpg", Image.Stretch, undefined, undefined]
     ]
     readonly property string testText:

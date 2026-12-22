@@ -7,3 +7,4 @@ SOURCES += main.cpp
 
 RESOURCES += qml.qrc
 
+QMAKE_PROJECT_DEPTH = 0
